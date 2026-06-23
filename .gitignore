@@ -1,0 +1,13 @@
+# Segredos e config local — NUNCA versionar
+.zshrc.local
+*.local
+*.secret
+.env
+.env.*
+
+# Backups
+*.backup-*
+*.bak
+
+# macOS
+.DS_Store
